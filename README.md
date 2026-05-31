@@ -1,19 +1,22 @@
-# XOS 4.0 new
+# XOS 5.0
 
 A professional lightweight operating system with HD Graphics.
 
 ## Overview
 
-XOS 4.0 new introduces high-resolution GUI and improved kernel stability.
+XOS 5.0 introduces high-resolution GUI and improved kernel stability.
 
 ## Features
 
-- minimal kernel functionality
-- file operation
-- minimal programs
+- Kernel functionality
+- File operation
+- Programs
+- Minimal XCC compiler
+- Game!
+- Power functions
 
 ### Building
 bash:
   ------------------------
-  make run
+  make clean && make run 
   ------------------------
